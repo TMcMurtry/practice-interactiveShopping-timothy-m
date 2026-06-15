@@ -22,8 +22,9 @@ addbutton.addEventListener('click', () => {
             li.replaceChild(editText, span);
             editButton.textContent = 'Save'
         } else {
-            const newText = li.querySelector('input').value;
-            li.replaceChild(span, li.querySelector('input'));
+            const newText = li.querySelector('input');
+            span.textContent = newText.value;
+            li.replaceChild(span, newText);
             editButton.textContent = 'Edit';
         }
     })
